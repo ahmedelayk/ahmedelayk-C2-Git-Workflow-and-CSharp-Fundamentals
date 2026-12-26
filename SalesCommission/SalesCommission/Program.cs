@@ -61,7 +61,15 @@ if (isValid)
 
     decimal originalCommission = netSales * commisionRate;
 
-    decimal returnRate = returnedProductsValue / grossMonthlySalesRevenue * 100;
+    decimal returnRate;
+    if (grossMonthlySalesRevenue == 0)
+    {
+        returnRate = 0m;
+    }
+    else
+    {
+        returnRate = returnedProductsValue / grossMonthlySalesRevenue * 100;
+    }
 
     decimal returnPenalty = 0m;
 
