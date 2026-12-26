@@ -89,6 +89,26 @@ if (isValid)
 
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
+    string performanceStatus = "";
+
+    if (achievementPercentage >= 150)
+    {
+        performanceStatus = "Outstanding";
+
+    }
+    else if (achievementPercentage >= 100)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (achievementPercentage >= 50)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
+
     // ========== REPORT ==========
     string Currency = "EGP";
     Console.WriteLine("==================================================");
@@ -109,6 +129,9 @@ if (isValid)
     Console.WriteLine("Commission Deduction: {0:N2} {1}", returnPenalty, Currency);
     Console.WriteLine("Final Commission: {0:N2} {1}", finalCommission, Currency);
     Console.WriteLine("Performance Bonus: {0:N2} {1}", performanceBonus, Currency);
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine("Final Compensation: {0:N2} {1}", finalCompensation, Currency);
+    Console.WriteLine("Performance Status: {0}", performanceStatus);
 
 }
 else
