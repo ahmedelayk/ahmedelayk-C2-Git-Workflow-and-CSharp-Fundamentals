@@ -80,6 +80,15 @@ if (isValid)
 
     decimal finalCommission = originalCommission - returnPenalty;
 
+    decimal performanceBonus = 0m;
+
+    if (achievementPercentage >= 150 && returnRate <= 5)
+    {
+        performanceBonus = 2000m;
+    }
+
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+
     // ========== REPORT ==========
     string Currency = "EGP";
     Console.WriteLine("==================================================");
@@ -99,6 +108,7 @@ if (isValid)
     Console.WriteLine("Original Commission: {0:N2} {1}", originalCommission, Currency);
     Console.WriteLine("Commission Deduction: {0:N2} {1}", returnPenalty, Currency);
     Console.WriteLine("Final Commission: {0:N2} {1}", finalCommission, Currency);
+    Console.WriteLine("Performance Bonus: {0:N2} {1}", performanceBonus, Currency);
 
 }
 else
