@@ -61,6 +61,17 @@ if (isValid)
 
     decimal originalCommission = netSales * commisionRate;
 
+    decimal returnRate = returnedProductsValue / grossMonthlySalesRevenue * 100;
+
+    decimal returnPenalty = 0m;
+
+    if (returnRate > 10)
+    {
+        returnPenalty = originalCommission * 0.5m;
+    }
+
+    decimal finalCommission = originalCommission - returnPenalty;
+
     // ========== REPORT ==========
     string Currency = "EGP";
     Console.WriteLine("Employee Name: {0}", employeeName);
