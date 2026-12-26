@@ -74,8 +74,12 @@ if (isValid)
 
     // ========== REPORT ==========
     string Currency = "EGP";
+    Console.WriteLine("==================================================");
+    Console.WriteLine("        MONTHLY SALES COMPENSATION REPORT");
+    Console.WriteLine("==================================================");
     Console.WriteLine("Employee Name: {0}", employeeName);
-    Console.WriteLine("Net Sales: {0:N2} {1}", netSales, Currency);
+    Console.WriteLine("Basic Salary: {0:N2} {1}", basicSalary, Currency);
+
 }
 else
 {
