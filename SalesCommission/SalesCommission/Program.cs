@@ -13,6 +13,7 @@ if(isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossMonthlySalesRevenue - returnedProductsValue;
+    decimal achievementPercentage = netSales / monthlySalesTarget * 100;
 
     // ========== REPORT ==========
     string Currency = "EGP";
