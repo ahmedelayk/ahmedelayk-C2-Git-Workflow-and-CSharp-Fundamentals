@@ -85,6 +85,12 @@ if (isValid)
     Console.WriteLine("Net Sales: {0:N2} {1}", netSales, Currency);
     Console.WriteLine("Monthly Target: {0:N2} {1}", monthlySalesTarget, Currency);
     Console.WriteLine("Target Achievement: {0:F2}%", achievementPercentage);
+    Console.WriteLine("Return Rate: {0:F2}%", returnRate);
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine("Commission Rate: {0:F2}%", commisionRate * 100);
+    Console.WriteLine("Original Commission: {0:N2} {1}", originalCommission, Currency);
+    Console.WriteLine("Commission Deduction: {0:N2} {1}", returnPenalty, Currency);
+    Console.WriteLine("Final Commission: {0:N2} {1}", finalCommission, Currency);
 
 }
 else
