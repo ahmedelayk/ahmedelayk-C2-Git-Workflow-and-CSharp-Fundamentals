@@ -6,10 +6,31 @@ decimal returnedProductsValue = 6_000m;
 decimal monthlySalesTarget = 120_000m;
 
 // ========== VALIDATION ==========
-bool isValid = true;
+bool isValid = false;
 string errorMessage = "";
 
-if(isValid)
+if (basicSalary < 0)
+{
+    errorMessage = "Error: Basic salary cannot be negative.";
+}
+
+if (grossMonthlySalesRevenue < 0)
+{
+    errorMessage = "Error: Gross sales cannot be negative.";
+}
+
+if (returnedProductsValue < 0)
+{
+    errorMessage = "Error: Returned products value cannot be negative.";
+}
+
+if (returnedProductsValue > grossMonthlySalesRevenue)
+{
+    errorMessage = "Error: Returned products value cannot exceed gross sales.";
+}
+
+
+if (isValid)
 {
     // ========== CALCULATIONS ==========
     decimal netSales = grossMonthlySalesRevenue - returnedProductsValue;
@@ -21,6 +42,6 @@ if(isValid)
 }
 else
 {
-
+    Console.WriteLine(errorMessage);
 }
 
