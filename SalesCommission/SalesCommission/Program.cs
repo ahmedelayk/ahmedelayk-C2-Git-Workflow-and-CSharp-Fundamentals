@@ -5,4 +5,22 @@ decimal grossMonthlySalesRevenue = 210_000m;
 decimal returnedProductsValue = 6_000m;
 decimal monthlySalesTarget = 120_000m;
 
+// ========== VALIDATION ==========
+bool isValid = true;
+string errorMessage = "";
+
+if(isValid)
+{
+    // ========== CALCULATIONS ==========
+    decimal netSales = grossMonthlySalesRevenue - returnedProductsValue;
+
+    // ========== REPORT ==========
+    string Currency = "EGP";
+    Console.WriteLine("Employee Name: {0}", employeeName);
+    Console.WriteLine("Net Sales: {0:N2} {1}", netSales, Currency);
+}
+else
+{
+
+}
 
