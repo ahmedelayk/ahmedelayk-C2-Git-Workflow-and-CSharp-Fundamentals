@@ -79,6 +79,12 @@ if (isValid)
     Console.WriteLine("==================================================");
     Console.WriteLine("Employee Name: {0}", employeeName);
     Console.WriteLine("Basic Salary: {0:N2} {1}", basicSalary, Currency);
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine("Gross Sales: {0:N2} {1}", grossMonthlySalesRevenue, Currency);
+    Console.WriteLine("Returned Products: {0:N2} {1}", returnedProductsValue, Currency);
+    Console.WriteLine("Net Sales: {0:N2} {1}", netSales, Currency);
+    Console.WriteLine("Monthly Target: {0:N2} {1}", monthlySalesTarget, Currency);
+    Console.WriteLine("Target Achievement: {0:F2}%", achievementPercentage);
 
 }
 else
