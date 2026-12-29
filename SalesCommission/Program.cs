@@ -41,26 +41,26 @@ if (isValid)
     // ========== CALCULATIONS ==========
     decimal netSales = grossMonthlySalesRevenue - returnedProductsValue;
     decimal achievementPercentage = netSales / monthlySalesTarget * 100;
-    decimal commisionRate = 0m;
+    decimal commissionRate = 0m;
 
     if (achievementPercentage < 50)
     {
-        commisionRate = 0m;
+        commissionRate = 0m;
     }
     else if (achievementPercentage >= 50 && achievementPercentage < 100)
     {
-        commisionRate = 0.02m;
+        commissionRate = 0.02m;
     }
     else if (achievementPercentage >= 100 && achievementPercentage < 150)
     {
-        commisionRate = 0.05m;
+        commissionRate = 0.05m;
     }
     else if (achievementPercentage >= 150)
     {
-        commisionRate = 0.08m;
+        commissionRate = 0.08m;
     }
 
-    decimal originalCommission = netSales * commisionRate;
+    decimal originalCommission = netSales * commissionRate;
 
     decimal returnRate;
     if (grossMonthlySalesRevenue == 0)
@@ -125,7 +125,7 @@ if (isValid)
     Console.WriteLine("Target Achievement: {0:F2}%", achievementPercentage);
     Console.WriteLine("Return Rate: {0:F2}%", returnRate);
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine("Commission Rate: {0:F2}%", commisionRate * 100);
+    Console.WriteLine("Commission Rate: {0:F2}%", commissionRate * 100);
     Console.WriteLine("Original Commission: {0:N2} {1}", originalCommission, Currency);
     Console.WriteLine("Commission Deduction: {0:N2} {1}", returnPenalty, Currency);
     Console.WriteLine("Final Commission: {0:N2} {1}", finalCommission, Currency);
