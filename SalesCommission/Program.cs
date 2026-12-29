@@ -14,26 +14,22 @@ if (basicSalary < 0)
     isValid = false;
     errorMessage = "Error: Basic salary cannot be negative.";
 }
-
-if (grossMonthlySalesRevenue < 0)
+else if (grossMonthlySalesRevenue < 0)
 {
     isValid = false;
     errorMessage = "Error: Gross sales cannot be negative.";
 }
-
-if (returnedProductsValue < 0)
+else if (returnedProductsValue < 0)
 {
     isValid = false;
     errorMessage = "Error: Returned products value cannot be negative.";
 }
-
-if (returnedProductsValue > grossMonthlySalesRevenue)
+else if (returnedProductsValue > grossMonthlySalesRevenue)
 {
     isValid = false;
     errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
-
-if (monthlySalesTarget <= 0)
+else if (monthlySalesTarget <= 0)
 {
     isValid = false;
     errorMessage = "Error: Monthly target must be greater than zero.";
