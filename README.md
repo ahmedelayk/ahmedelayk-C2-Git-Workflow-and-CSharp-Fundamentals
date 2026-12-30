@@ -8,11 +8,11 @@ A C# console application that calculates employee commissions, bonuses, return p
    ```bash
    git clone https://github.com/ahmedelayk/ahmedelayk-C2-Git-Workflow-and-CSharp-Fundamentals.git
    ```
-2. Navigate to the project directory:
+2. Navigate to the repository root:
    ```bash
-   cd SalesCommission/SalesCommission
+   cd ahmedelayk-C2-Git-Workflow-and-CSharp-Fundamentals
    ```
 3. Run the application:
    ```bash
-   dotnet run
+   dotnet run --project SalesCommission
    ```
